@@ -8,5 +8,6 @@ namespace esgit
 {
     internal class Classe
     {
+        int a = 5;
     }
 }
